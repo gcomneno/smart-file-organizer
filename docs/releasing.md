@@ -86,3 +86,7 @@ gh attestation verify PATH -R gcomneno/smart-file-organizer \
 A tag/version mismatch, non-reproducible build, checksum mismatch, failed smoke
 test, failed attestation generation, draft asset mismatch, or existing release
 with the same tag stops publication. Artifacts are not silently replaced.
+
+## Default-branch review
+
+Submit changes targeting `main` as pull requests. Wait for the quality checks, both Python test jobs, and the installed-package smoke tests to pass. Tag the reviewed commit only after merge; the release workflow publishes artifacts for that tag and does not push a commit to `main`. If a required check is missing, investigate why rather than bypassing it.
